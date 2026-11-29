@@ -3,9 +3,9 @@ updates:
     - package-ecosystem: npm
       directory: /
       schedule:
-        interval: cron
-        cronjob: "0 22 * * *"
-        timezone: Etc/UTC
+          interval: cron
+          cronjob: "0 22 * * *"
+          timezone: Etc/UTC
       commit-message:
           prefix: build(deps)
       groups:
@@ -21,9 +21,9 @@ updates:
     - package-ecosystem: github-actions
       directory: /
       schedule:
-        interval: cron
-        cronjob: "0 22 * * *"
-        timezone: Etc/UTC
+          interval: cron
+          cronjob: "0 22 * * *"
+          timezone: Etc/UTC
       commit-message:
           prefix: ci(deps)
       groups:
