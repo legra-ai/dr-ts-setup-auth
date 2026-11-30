@@ -27,8 +27,8 @@ importers:
         specifier: ^7.2.0
         version: 7.2.0
       '@google-cloud/service-usage':
-        specifier: ^4.1.0
-        version: 4.2.2
+        specifier: ^5.2.0
+        version: 5.2.0
       '@googleapis/oauth2':
         specifier: ^1.0.7
         version: 1.0.7
@@ -610,9 +610,9 @@ packages:
     resolution: {integrity: sha512-gr+icfT3YR+fPfSl3qcJPg7ixSOugnMvfwAbITBm01NbrUYU3sGEK6YqjXDMLX8SH7bQhUJ47Gl93ef3MO+6hw==}
     engines: {node: '>=22'}
 
-  '@google-cloud/service-usage@4.2.2':
-    resolution: {integrity: sha512-iaK/S2bqsQFCPIGW8CG0+B+rkwkoJWnVD7A2SJmdknlaOJ6/8vcnhTfFx+BhFLjSPcTGs+Mlc4SP3QUKlBWmIA==}
-    engines: {node: '>=18'}
+  '@google-cloud/service-usage@5.2.0':
+    resolution: {integrity: sha512-AnfHNmhhggsMhcMzcw/SLJtJRaaYe4PXk50aXayGnee3r9bgktkSR9bEH/1CKk2bxROc3QRsCuYQYuQBitCjfA==}
+    engines: {node: '>=22'}
 
   '@googleapis/oauth2@1.0.7':
     resolution: {integrity: sha512-8vElraqqkyOkoGv0BeYZAh3OTlyxuy9Xisv9P+Pekz/PIB3c5GHnxndw5ANxlKuGXf123hgBpToUuG+4qkarlw==}
@@ -3569,9 +3569,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@google-cloud/service-usage@4.2.2':
+  '@google-cloud/service-usage@5.2.0':
     dependencies:
-      google-gax: 5.0.8
+      google-gax: 6.17.0
     transitivePeerDependencies:
       - supports-color
 
