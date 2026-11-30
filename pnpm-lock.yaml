@@ -18,8 +18,8 @@ importers:
         specifier: 5.1.0
         version: 5.1.0
       '@google-cloud/iap':
-        specifier: ^4.0.1
-        version: 4.4.1
+        specifier: ^5.2.0
+        version: 5.2.0
       '@google-cloud/org-policy':
         specifier: ^4.0.1
         version: 4.3.2
@@ -590,9 +590,9 @@ packages:
     resolution: {integrity: sha512-uvnL5qGkJNhdIJgFe13j4yBq/egT6Gbj/X/3KWg55BBA+3hjBuIhonQ0G7rP3aCU1UPi1ISJPpwlt3u8utATnQ==}
     engines: {node: '>=22'}
 
-  '@google-cloud/iap@4.4.1':
-    resolution: {integrity: sha512-FJnXkX1u4AQ326EuX8hPtReZILfMSFHzfrEW1ji/jM+q+gfvz1REmZsd5sCKMec458w0avPjtnnF6bxCDj0Kug==}
-    engines: {node: '>=18'}
+  '@google-cloud/iap@5.2.0':
+    resolution: {integrity: sha512-oJRLxObgwVBRhryFfflFKv9r61z1dmwN+dnM2zkS4pswAVH0YCcXKf4WlEU1rtF1qWCYxmUAp5pmv6vdmvF6BQ==}
+    engines: {node: '>=22'}
 
   '@google-cloud/org-policy@4.3.2':
     resolution: {integrity: sha512-V6WbT1J2ygHE/wPPX/xT41kmOXhXcrX/c2X+GsM3PYQsIThKL276E8YVVWx6jwZXMgR24+Y8WX4cdNbKFG2XIA==}
@@ -3523,9 +3523,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@google-cloud/iap@4.4.1':
+  '@google-cloud/iap@5.2.0':
     dependencies:
-      google-gax: 5.0.8
+      google-gax: 6.17.0
     transitivePeerDependencies:
       - supports-color
 
