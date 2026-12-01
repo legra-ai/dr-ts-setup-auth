@@ -69,7 +69,7 @@
         "@google-cloud/org-policy": "^4.0.1",
         "@google-cloud/resource-manager": "^7.2.0",
         "@google-cloud/service-usage": "^5.2.0",
-        "@googleapis/oauth2": "^1.0.7",
+        "@googleapis/oauth2": "^10.0.1",
         "axios": "^1.8.4",
         "build": "^0.1.4",
         "commander": "14.0.0",
