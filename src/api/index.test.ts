@@ -12,13 +12,15 @@ import {
 
 // Mock the GCP dependencies
 vi.mock("../providers/gcp/oauth/client.js", () => ({
-  GcpOAuthWebClientManager: vi.fn().mockImplementation(() => ({
-    createClient: vi.fn().mockResolvedValue({
-      clientId: "test-client-id",
-      clientSecret: "test-client-secret",
-    }),
-    updateRedirectUris: vi.fn().mockResolvedValue(undefined),
-  })),
+  GcpOAuthWebClientManager: vi.fn().mockImplementation(function () {
+    return {
+      createClient: vi.fn().mockResolvedValue({
+        clientId: "test-client-id",
+        clientSecret: "test-client-secret",
+      }),
+      updateRedirectUris: vi.fn().mockResolvedValue(undefined),
+    }
+  }),
 }))
 
 vi.mock("../providers/gcp/creds/identity.js", () => ({
