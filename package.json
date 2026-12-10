@@ -78,7 +78,7 @@
         "google-auth-library": "^11.3.4",
         "google-gax": "^6.17.0",
         "googleapis": "191.0.0",
-        "vercel": "68.6.0"
+        "vercel": "68.7.0"
     },
     "devDependencies": {
         "@commitlint/cli": "^21.3.0",
