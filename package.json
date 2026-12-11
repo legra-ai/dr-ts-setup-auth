@@ -64,7 +64,7 @@
     "homepage": "https://github.com/dataroadinc/dr-ts-setup-auth#readme",
     "dependencies": {
         "@commander-js/extra-typings": "15.1.0",
-        "@google-cloud/iam-credentials": "5.1.0",
+        "@google-cloud/iam-credentials": "5.2.0",
         "@google-cloud/iap": "^5.2.0",
         "@google-cloud/org-policy": "^5.2.0",
         "@google-cloud/resource-manager": "^7.2.0",
@@ -78,7 +78,7 @@
         "google-auth-library": "^11.3.4",
         "google-gax": "^6.17.0",
         "googleapis": "191.0.0",
-        "vercel": "68.7.0"
+        "vercel": "68.9.0"
     },
     "devDependencies": {
         "@commitlint/cli": "^21.3.0",
