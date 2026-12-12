@@ -6,15 +6,13 @@
         "skipLibCheck": true,
         "strict": true,
         "esModuleInterop": true,
-        "module": "ESNext",
-        "moduleResolution": "node",
+        "module": "NodeNext",
         "resolveJsonModule": true,
         "isolatedModules": true,
         "declaration": true,
         "outDir": "./dist",
         "rootDir": "./src",
-        "removeComments": true,
-        "baseUrl": "./src"
+        "removeComments": true
     },
     "include": ["src/**/*"],
     "exclude": ["node_modules", "dist"]

@@ -2,9 +2,8 @@ onlyBuiltDependencies:
     - esbuild
     - unrs-resolver
 overrides:
-    # google-gax pins google-auth-library exactly; let it share the project's
-    # copy so GoogleAuth instances are type-compatible across clients.
-    google-gax>google-auth-library: ^10.9.1
+    # Share the same GoogleAuth class across generated clients and this package.
+    google-gax>google-auth-library: "$google-auth-library"
 ignoredOptionalDependencies:
     # vercel's JS fallback for exotic platforms. pnpm skips it on Linux and
     # macOS, and with it the rollup native bindings that vitest also needs.
