@@ -56,12 +56,12 @@
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "https://github.com/dataroadinc/dr-ts-setup-auth.git"
+        "url": "https://github.com/legra-ai/dr-ts-setup-auth.git"
     },
     "bugs": {
-        "url": "https://github.com/dataroadinc/dr-ts-setup-auth/issues"
+        "url": "https://github.com/legra-ai/dr-ts-setup-auth/issues"
     },
-    "homepage": "https://github.com/dataroadinc/dr-ts-setup-auth#readme",
+    "homepage": "https://github.com/legra-ai/dr-ts-setup-auth#readme",
     "dependencies": {
         "@commander-js/extra-typings": "15.1.0",
         "@google-cloud/iam-credentials": "5.2.0",
