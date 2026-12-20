@@ -64,7 +64,7 @@
     "homepage": "https://github.com/legra-ai/dr-ts-setup-auth#readme",
     "dependencies": {
         "@commander-js/extra-typings": "15.1.0",
-        "@google-cloud/iam-credentials": "5.2.0",
+        "@google-cloud/iam-credentials": "5.2.1",
         "@google-cloud/iap": "^5.2.0",
         "@google-cloud/org-policy": "^5.2.0",
         "@google-cloud/resource-manager": "^7.2.0",

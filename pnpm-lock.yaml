@@ -15,8 +15,8 @@ importers:
         specifier: 15.1.0
         version: 15.1.0(commander@15.1.0)
       '@google-cloud/iam-credentials':
-        specifier: 5.2.0
-        version: 5.2.0
+        specifier: 5.2.1
+        version: 5.2.1
       '@google-cloud/iap':
         specifier: ^5.2.0
         version: 5.3.1
@@ -602,8 +602,8 @@ packages:
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@google-cloud/iam-credentials@5.2.0':
-    resolution: {integrity: sha512-GKO05VvibSzeQZY2SMiAygRQHTf4V611Nn6u98MdrM+pZETCnevO+wdwzc7U9D1vXI1DeJqXQcCKM7h+AYHb7A==}
+  '@google-cloud/iam-credentials@5.2.1':
+    resolution: {integrity: sha512-QtrlzpGmQ68amXoBMtXe1r2YqyuXpo0hwTDARSvYCgUIunUYcnL5LVm24SjU771IrWWXKmqqQxAZPp61IjQ2ew==}
     engines: {node: '>=22'}
 
   '@google-cloud/iap@5.3.1':
@@ -3271,7 +3271,7 @@ snapshots:
       '@eslint/core': 0.17.0
       levn: 0.4.1
 
-  '@google-cloud/iam-credentials@5.2.0':
+  '@google-cloud/iam-credentials@5.2.1':
     dependencies:
       google-gax: 6.18.1
     transitivePeerDependencies:
